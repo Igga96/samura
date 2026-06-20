@@ -1,0 +1,8 @@
+const SectionFirst_vue_vue_type_style_index_0_scoped_71c96b5d_lang = ".section-first[data-v-71c96b5d]{background-position:50%;background-repeat:no-repeat;background-size:contain;height:782px;margin:0;padding:0 10px;width:100vw;display:flex;flex-direction:column;justify-content:space-between}.section-first .content[data-v-71c96b5d]{display:flex;flex-direction:column;align-items:center}.section-first .section-first__title[data-v-71c96b5d]{font-size:90px;line-height:110%;text-align:center;text-transform:uppercase;margin-bottom:20px}.section-first .buttons[data-v-71c96b5d]{margin:40px 0 180px;display:flex;gap:10px;justify-content:center}.section-first .bottom-button[data-v-71c96b5d]{margin:74px 0 20px;display:flex;justify-content:center}.section-first .bottom-button .circle[data-v-71c96b5d]{background:#fff6}@media screen and (max-width:541px){.section-first[data-v-71c96b5d]{background-image:url(../../public/images/company-projects-mobile.webp);background-size:cover;height:673px;width:100%;margin:0;border-bottom-left-radius:30px;border-bottom-right-radius:30px}.section-first .section-first__title[data-v-71c96b5d]{font-size:36px;line-height:40px;text-transform:none}.section-first .buttons[data-v-71c96b5d]{margin-top:70px;align-items:center;flex-direction:column;gap:8px;width:100%}.section-first .buttons .button[data-v-71c96b5d]{width:calc(100% - 40px)}.section-first .bottom-button[data-v-71c96b5d]{margin:36px 0 16px}}";
+
+const SectionFirstStyles_D69WKt2u = [
+  SectionFirst_vue_vue_type_style_index_0_scoped_71c96b5d_lang
+];
+
+export { SectionFirstStyles_D69WKt2u as default };
+//# sourceMappingURL=SectionFirst-styles.D69WKt2u.mjs.map

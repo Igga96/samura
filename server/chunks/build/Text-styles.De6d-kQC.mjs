@@ -1,0 +1,8 @@
+const Text_vue_vue_type_style_index_0_scoped_131c6d33_lang = ".text[data-v-131c6d33]{font-weight:400}.text-color-white[data-v-131c6d33]{color:#fff}.text-color-dark[data-v-131c6d33]{color:var(--color-dark)}.text-color-dark-gray[data-v-131c6d33]{color:var(--color-dark-gray)}.text-color-accent[data-v-131c6d33]{color:var(--color-accent)}.text-color-red[data-v-131c6d33]{color:#ed2626}.text-color-gray[data-v-131c6d33]{color:#b1b5c3}.text-size-xs[data-v-131c6d33]{font-size:calc(16px*var(--font-scale));line-height:24px}.text-size-m[data-v-131c6d33],.text-size-s[data-v-131c6d33]{font-size:calc(18px*var(--font-scale));line-height:28px}.text-size-l[data-v-131c6d33],.text-size-xl[data-v-131c6d33],.text-size-xxl[data-v-131c6d33]{font-size:calc(20px*var(--font-scale));line-height:28px}.text-size-xxxl[data-v-131c6d33]{font-size:calc(24px*var(--font-scale));line-height:32px}@media screen and (max-width:769px){.text-size-s[data-v-131c6d33],.text-size-xs[data-v-131c6d33]{font-size:calc(14px*var(--font-scale))}.text-size-s[data-v-131c6d33]{line-height:24px}.text-size-l[data-v-131c6d33],.text-size-m[data-v-131c6d33]{font-size:calc(16px*var(--font-scale));line-height:24px}.text-size-xl[data-v-131c6d33],.text-size-xxl[data-v-131c6d33]{font-size:calc(20px*var(--font-scale));line-height:28px}.text-size-xxxl[data-v-131c6d33]{font-size:calc(24px*var(--font-scale));line-height:32px}}@media screen and (max-width:541px){.text-size-xl[data-v-131c6d33]{font-size:16px;line-height:24px}}";
+
+const TextStyles_De6dKQC = [
+  Text_vue_vue_type_style_index_0_scoped_131c6d33_lang
+];
+
+export { TextStyles_De6dKQC as default };
+//# sourceMappingURL=Text-styles.De6d-kQC.mjs.map
